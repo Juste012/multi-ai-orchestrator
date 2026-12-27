@@ -1,0 +1,13 @@
+{
+  "providers": {
+    "openai":    {"enabled": true, "model": "", "price_input_per_mtok": null, "price_output_per_mtok": null},
+    "anthropic": {"enabled": true, "model": "", "price_input_per_mtok": null, "price_output_per_mtok": null},
+    "gemini":    {"enabled": true, "model": "", "price_input_per_mtok": null, "price_output_per_mtok": null},
+    "deepseek":  {"enabled": true, "model": "", "price_input_per_mtok": null, "price_output_per_mtok": null}
+  },
+  "timeout_seconds": 90,
+  "max_retries": 2,
+  "max_output_tokens": 2048,
+  "max_cost_usd_per_request": null,
+  "history": {"enabled": true, "max_chars": 40000, "keep_recent_messages": 6}
+}
